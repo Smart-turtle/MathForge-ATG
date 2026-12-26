@@ -1,4 +1,10 @@
-# Maintaining the offline source map
+# Maintainer tools
+
+## Build the two release archives
+
+Run `python tools/package_release.py` with a clean, committed skill and demo. It reads the exact Git blobs from HEAD and writes the skill ZIP, the offline lab ZIP and `SHA256SUMS.txt` into `dist/`. Supply `--out` with a fresh directory for a second run. Paths, timestamps and file modes inside the archives are fixed. The script verifies archive contents and leaves publishing to the maintainer.
+
+## Maintain the offline source map
 
 For the existing version, run these from the repository root.
 

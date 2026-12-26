@@ -95,4 +95,4 @@ The four declarations cover congruence rank, an error-row inequality, a shared-c
 
 The [source guide](skills/mathforge/references/atg-use.md) uses [openai/math at 25d68c0](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2), checked on 2026-12-26, and links independent work. Full manuscripts stay upstream. An optional `--fetch` retrieves a requested file and verifies its digest. For current research recheck revisions, corrections and dependencies. Locator checks establish where text occurs. They cannot certify a preprint or a disputed theorem.
 
-[Contribute a counterexample or correction](CONTRIBUTING.md) · [MIT for original content](LICENSE) · [Sources and attribution](skills/mathforge/NOTICE.md)
+[Share card](docs/social.png) · [Contribute a counterexample or correction](CONTRIBUTING.md) · [MIT for original content](LICENSE) · [Sources and attribution](skills/mathforge/NOTICE.md)

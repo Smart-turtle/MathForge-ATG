@@ -95,4 +95,4 @@ lake env lean skills/mathforge/scripts/ATGCut.lean
 
 [原文查询指南](skills/mathforge/references/atg-use.md)采用 2026-12-26 核对的 [openai/math 固定版本](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2)，并列出相关独立论文。论文全文保留在上游，需要时可加 `--fetch` 获取指定文件并核对摘要。研究前沿问题仍应复查新版本、勘误和证明依赖。准确定位到预印本中的陈述，不代表已经独立验证其证明。
 
-[贡献反例或勘误](CONTRIBUTING.md) · [原创内容 MIT 许可](LICENSE) · [来源与署名](skills/mathforge/NOTICE.md)
+[中文分享图](assets/social-zh.png) · [贡献反例或勘误](CONTRIBUTING.md) · [原创内容 MIT 许可](LICENSE) · [来源与署名](skills/mathforge/NOTICE.md)
