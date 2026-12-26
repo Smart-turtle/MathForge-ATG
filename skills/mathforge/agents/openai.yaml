@@ -1,0 +1,6 @@
+interface:
+  display_name: "MathForge"
+  icon_small: "./agents/mark.svg"
+  brand_color: "#5A3FDB"
+  short_description: "Solve math problems and check ATG proof steps"
+  default_prompt: "Use $mathforge to check my claim, look for counterexamples and give a verifiable proof or a precise remaining gap."

@@ -1,0 +1,166 @@
+{
+  "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+  "checked": "2026-12-26",
+  "files": {
+    "382": [
+      "lean/docs/382.md",
+      "261dd4017a88163863643474f11802241f4a58c1850d114142d40609b10ce56a"
+    ],
+    "383": [
+      "lean/docs/383.md",
+      "feb4ff8d2f2ad486cdbb20bddcd0a7f0c7aaf4aaa79c52d27408e50143504f4a"
+    ],
+    "384": [
+      "lean/docs/384.md",
+      "6767a0a01636c6dd8c0a048f5a831a11c3aaea1796c72c71974d01efd052248f"
+    ],
+    "385": [
+      "lean/docs/385.md",
+      "20a1564b9ba42881dbe85cf2f0122c903132e59c763ddcaea426afc5c3eed29a"
+    ],
+    "386": [
+      "lean/docs/386.md",
+      "2d6e6fe95f241c2d83931a2876414ea16c4591387ae9d7dce5d4e761b4cf97cd"
+    ],
+    "ABC": [
+      "preprints/The-abc-conjecture-December-11-2026/build/main.tex",
+      "107a60261f60a2e39ff4b4d6e007b571ad4a49a0401e7a17bc237d619539a4a7"
+    ],
+    "AC": [
+      "preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex",
+      "d64a5cd89ef50873c2619a3e85d5bc05fe3cc1f5b1ad7ab1a95e39b751949f9c"
+    ],
+    "ASH": [
+      "preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex",
+      "4d673ba425def965b955bb45a11b4313a7dc436b6a56e2169c65fb58eb5eb98e"
+    ],
+    "ATG": [
+      "preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex",
+      "e2535996d9b9d318fd527f56fff8e0480a20027220c37a196bc02f98a44dee23"
+    ],
+    "BEAL": [
+      "preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex",
+      "186ac2dc0717c50f642fd5b5fdaaec4adc0c780364b2fba8fad68e2726288c8a"
+    ],
+    "BSD": [
+      "preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex",
+      "aa26ec0068ed70e5c10946955c071b14e724c1193859699f76f7aa595c60e756"
+    ],
+    "EG-catalysts": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/catalysts.tex",
+      "30efc0d823d20ab04f6d39efd50dd75d2c7a7cea65cb10cf73798ffc94caadec"
+    ],
+    "EG-compressor": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/compressor.tex",
+      "1e71b7e2f42fbef493f5d2ce81f75cf8da8962a709abbb9ee78162db6265cf27"
+    ],
+    "EG-curvature": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/curvature.tex",
+      "917a2c4cfd3a17f2a3feadceb4a30067061e7963d140f3a0cf90aee1cab19bd1"
+    ],
+    "EG-descent": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/descent.tex",
+      "26867c00ed067eaa95326e15111707e203985ac9a20db4890fa0182fbb3b49ed"
+    ],
+    "EG-diagonal": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/diagonal.tex",
+      "8b3c04de3d98467850fb17e449cd1888bd679f7986c16bc35125e9b12f12cd0e"
+    ],
+    "EG-ew": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/ew.tex",
+      "c32803ed338b4a1a98aba982eda5dae4b71bdda5f6789868d7734c342da64c3c"
+    ],
+    "EG-exact": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/exact.tex",
+      "4c117e5c81545968d813a26e964b0c955afb80cb91ee15c51ea8f4e9e52ee7b4"
+    ],
+    "EG-hilbert": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/hilbert.tex",
+      "1747ba055ba8375259d39b2f5194108efdb6ef0190f0f42094e2655047d0dde3"
+    ],
+    "EG-intro": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex",
+      "d954afc0f54489e16d5e16b2b3df701f89653bed99e6c6dab822b0637b6b5ccf"
+    ],
+    "EG-ports": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/ports.tex",
+      "a834dff84d256a69aee8e14af69bbcbcfc77a1f011823b6bff7c1dfc2de26068"
+    ],
+    "EG-prices": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/prices.tex",
+      "46297bc9dde7ccd5e3ceccdad65b08eafde0fc269593d42835d28b8b52180243"
+    ],
+    "EG-protocol": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/protocol.tex",
+      "ecc15dcbcf1511eb5b1adfff68aae8eb770246dfbeb00f90ccc31eaf7eb227ba"
+    ],
+    "EG-style": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/style.tex",
+      "635a3f396e00d3c80bbed343432d058e13e49a77c6e40e6d4a8e58831675ee5f"
+    ],
+    "EG-width": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/width.tex",
+      "c2ef6da6927f19ee94b78ace414d4f691502d92f6ad2399dd1ed5f635bb6e4a9"
+    ],
+    "EG": [
+      "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/main.tex",
+      "97ca6821da2c20587dda3b9a3d56f1813292b118fd198287952521a8fcb86d0a"
+    ],
+    "ELL": [
+      "preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/build/main.tex",
+      "54f32184eb39b15c5a567d847c6425fc6e8799ba484889baf247d7a4fd237830"
+    ],
+    "EMW": [
+      "preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/build/main.tex",
+      "a6ae72988f22b0873eb662d173e20f0e939a14cfc46873d2794f2cd01e0a2a9a"
+    ],
+    "ERH": [
+      "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+      "7231eac3da04b6f8792231b635667fc9b011441e90845778a89990e4068f2916"
+    ],
+    "LG": [
+      "preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/build/main.tex",
+      "dd6de4c3a95a5da486217122971425c2b0197d088c560a6e9a50491f53c12ab4"
+    ],
+    "MP": [
+      "preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/main.tex",
+      "b0c0509595cf158f7e3b9b899a7c7e4a90856951845668f02911aaa53deb5bfd"
+    ],
+    "MT": [
+      "preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/build/main.tex",
+      "cec25fbb8b544ac480f825ecb022b84359295c1e5a9f9f9bbfd8794d1ff8289c"
+    ],
+    "MZ": [
+      "preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/build/main.tex",
+      "8926d8010bab95f3323a47235a1eb4ebc5da514a67d92d0773b35387dfb0a6ca"
+    ],
+    "PS": [
+      "preprints/The-p-adic-Schanuel-conjecture-December-11-2026/build/main.tex",
+      "468e894c7680fa9ad403f9ec79f5a1a415cb226aeb391cfb5befaafb0802c83b"
+    ],
+    "SAC": [
+      "preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex",
+      "78ff160248ae96732f1a6a4c3867ff9fd77dc1ef1d1c607d367c2d4595332d98"
+    ],
+    "SC": [
+      "preprints/Schanuels-conjecture-December-11-2026/build/main.tex",
+      "218a8c9d38e1e45471a53dfa1a6af6c65a326044dfc7270b7ccad92f01df1339"
+    ],
+    "SHA": [
+      "preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/build/main.tex",
+      "214b3e25ee3dc8a41ee104ddaf2df62ea3df59bf48789fcce0d62b93640d99f1"
+    ],
+    "TATE": [
+      "preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/build/main.tex",
+      "d73acd897ea2c02ebd181b69b0e86de4b694e69177f11aa0cf679962bb369115"
+    ],
+    "VO": [
+      "preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex",
+      "b507d86018d62f14a63517cbb3b10284c5fc2755fc0f7c8f7f6db2e27f47123a"
+    ],
+    "ZP": [
+      "preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex",
+      "d132cbdcd0be7d46453df83af863bb00282213320b7e5099ba5ffe8cd5500b12"
+    ]
+  }
+}

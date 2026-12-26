@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.lake/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+/dist/
+/results/
+/prompts-*.jsonl
+/predictions*.jsonl
+/benchmark/predictions*.jsonl

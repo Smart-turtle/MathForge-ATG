@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+skills/mathforge/references/locators.json linguist-generated=true
+docs/quiz.js linguist-generated=true
